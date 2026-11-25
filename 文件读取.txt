@@ -1,0 +1,6 @@
+I like python.
+python is simple.
+I write python code.
+python is fun.
+python is easy.
+I love python.
